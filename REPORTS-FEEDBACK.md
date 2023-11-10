@@ -1,7 +1,8 @@
 REPORTS FEEDBACK
 
 Week 1: 
-Embarking on a journey with Volkswagen isn't just about ticking boxes; it's about diving headfirst into the nitty-gritty, understanding what they really want. So, buckle up as we spill the beans on our journey from dissecting briefings to brainstorming in a race against the clock.
+
+On a journey with Volkswagen isn't just about ticking boxes; it's about diving headfirst into the nitty-gritty, understanding what they really want. So, buckle up as we spill the beans on our journey from dissecting briefings to brainstorming in a race against the clock.
 
 1. Decoding the Briefing:
 
