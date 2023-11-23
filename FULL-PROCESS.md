@@ -11,6 +11,8 @@ surroundings (pedestrians, city,...). With this challenge, we want to get you th
 experiences beyond standards, boosting interactions and connections
 
 ## Research
+Figjam of our Research: [https://www.figma.com/file/rJqbxIRLOV974ItFvMJLG7/Bachelor-Thesis?type=whiteboard&node-id=0%3A1&t=YvXhOg0OXSdBnKR6-1](https://www.figma.com/file/rJqbxIRLOV974ItFvMJLG7/Bachelor-Thesis?type=whiteboard&node-id=0%3A1&t=YvXhOg0OXSdBnKR6-1)
+
 Coming up with our concept we used a few different
 brainstorm techniques and then narrowed down our ideas
 using converging techniques.
