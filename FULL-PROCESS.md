@@ -27,6 +27,17 @@ on this for 7 weeks.
 
 ![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Brainwriting.jpg)
 
+With Volkswagen we got a few options for our target audience and we decided to
+choose an audience that fits best with our way of thinking and what we think will be
+most fun to work on for 7 weeks.
+
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Target%20audience.jpg)
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Brain%20writing%202.jpg)
+
+
+
 ## Design
 
 ## Development
