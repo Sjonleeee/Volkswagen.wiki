@@ -11,3 +11,15 @@ surroundings (pedestrians, city,...). With this challenge, we want to get you th
 experiences beyond standards, boosting interactions and connections
 
 ## Research
+Coming up with our concept we used a few different
+brainstorm techniques and then narrowed down our ideas
+using converging techniques.
+We started with brainwriting to get some initial ideas. Once
+we had narrowed down our target audience and created
+some personas, we started writing down some pain points
+that would help us in further brainstorms.
+After diverging we decided to modify our “How might we”
+questions and started converging using a voting system,
+the COCD box, the 6 thinking hats and of course choosing
+an idea we are both passionate about as we will be working
+on this for 7 weeks.
