@@ -60,6 +60,17 @@ In designing a car feature that leverages the car's cameras to capture beautiful
 
 Natural colors are carefully incorporated, echoing the organic beauty of the surroundings captured by the car's cameras. Earthy greens, serene blues, and warm sunset hues become a canvas for the captured moments, enhancing the visual appeal while staying true to Volkswagen's commitment to a timeless and elegant design ethos. The result is a feature that not only celebrates the beauty seen through the car's lenses but does so in a way that resonates authentically with the brand's identity and the organic splendor of the world outside the vehicle.
 
+And so we set off on an adventure exploring different styles.
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/A4%20-%201.jpg)
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/A4%20-%203.jpg)
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/A4%20-%202.jpg)
+
+We then picked a style we'd like to use.
+
+
 ## Development
 
 ## Conclusion
