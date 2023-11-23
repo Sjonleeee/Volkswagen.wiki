@@ -34,6 +34,8 @@ most fun to work on for 7 weeks.
 
 ![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Target%20audience.jpg)
 
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Pain%20points.jpg)
+
 ![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Brain%20writing%202.jpg)
 
 
