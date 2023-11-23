@@ -57,6 +57,7 @@ most fun to work on for 7 weeks.
 We also did a competition analysis based on our first concept and decided to compare the core features of our concept to pioneers within the market.
 
 ## Design
+Figma of our Design: [https://www.figma.com/file/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?type=design&node-id=193%3A754&mode=design&t=T6t6ycLc0GCNcQp9-1](https://www.figma.com/file/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?type=design&node-id=193%3A754&mode=design&t=T6t6ycLc0GCNcQp9-1)
 
 In designing a car feature that leverages the car's cameras to capture beautiful moments, the focus is on seamlessly integrating Volkswagen's distinct style with the allure of natural colors. Embracing Volkswagen's design language, the interface employs gradients inspired by the brand's aesthetic to evoke a sense of modern sophistication. These gradients transition smoothly, mirroring the harmonious blend of technology and nature. 
 
