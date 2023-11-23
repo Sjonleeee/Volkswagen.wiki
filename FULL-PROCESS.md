@@ -56,6 +56,10 @@ We also did a competition analysis based on our first concept and decided to com
 
 ## Design
 
+In designing a car feature that leverages the car's cameras to capture beautiful moments, the focus is on seamlessly integrating Volkswagen's distinct style with the allure of natural colors. Embracing Volkswagen's design language, the interface employs gradients inspired by the brand's aesthetic to evoke a sense of modern sophistication. These gradients transition smoothly, mirroring the harmonious blend of technology and nature. 
+
+Natural colors are carefully incorporated, echoing the organic beauty of the surroundings captured by the car's cameras. Earthy greens, serene blues, and warm sunset hues become a canvas for the captured moments, enhancing the visual appeal while staying true to Volkswagen's commitment to a timeless and elegant design ethos. The result is a feature that not only celebrates the beauty seen through the car's lenses but does so in a way that resonates authentically with the brand's identity and the organic splendor of the world outside the vehicle.
+
 ## Development
 
 ## Conclusion
