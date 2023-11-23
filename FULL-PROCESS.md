@@ -1,5 +1,5 @@
 # Bachelor's Thesis for Volkswagen
-## The challenge
+# The challenge
 _"At Volkswagen, we are dedicated to more than just making cars. We are_
 _passionate about bringing people together on the road, creating unforgettable_
 _memories, and turning every journey into an adventure"_
@@ -10,7 +10,7 @@ goal at Volkswagen is to extend and share great experiences with our users' fami
 surroundings (pedestrians, city,...). With this challenge, we want to get you thinking about in-car
 experiences beyond standards, boosting interactions and connections
 
-## Research
+# Research
 Figjam of our Research: [https://www.figma.com/file/rJqbxIRLOV974ItFvMJLG7/Bachelor-Thesis?type=whiteboard&node-id=0%3A1&t=YvXhOg0OXSdBnKR6-1](https://www.figma.com/file/rJqbxIRLOV974ItFvMJLG7/Bachelor-Thesis?type=whiteboard&node-id=0%3A1&t=YvXhOg0OXSdBnKR6-1)
 
 Coming up with our concept we used a few different
@@ -56,7 +56,7 @@ most fun to work on for 7 weeks.
 
 We also did a competition analysis based on our first concept and decided to compare the core features of our concept to pioneers within the market.
 
-## Design
+# Design
 Figma of our Design: [https://www.figma.com/file/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?type=design&node-id=193%3A754&mode=design&t=T6t6ycLc0GCNcQp9-1](https://www.figma.com/file/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?type=design&node-id=193%3A754&mode=design&t=T6t6ycLc0GCNcQp9-1)
 
 In designing a car feature that leverages the car's cameras to capture beautiful moments, the focus is on seamlessly integrating Volkswagen's distinct style with the allure of natural colors. Embracing Volkswagen's design language, the interface employs gradients inspired by the brand's aesthetic to evoke a sense of modern sophistication. These gradients transition smoothly, mirroring the harmonious blend of technology and nature. 
@@ -71,21 +71,29 @@ And so we set off on an adventure exploring different styles.
 
 ![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/A4%20-%202.jpg)
 
-### Designing a car interface
+## Designing a car interface
 
 UI designing for a car interface presents a unique set of challenges and opportunities. The primary consideration is ensuring a distraction-free experience, placing crucial information within the driver's line of sight for quick accessibility. The use of large, clear icons and intuitive controls simplifies navigation, emphasizing safety. A minimalist design approach reduces visual clutter, focusing on essential elements and minimizing cognitive load. Contrast and legibility are paramount, especially considering varying lighting conditions and the need for quick comprehension. Thoughtful color schemes and typography contribute to a visually cohesive and aesthetically pleasing interface that aligns with the brand identity while maintaining readability. Iterative testing and user feedback play a pivotal role in refining the interface, ensuring it strikes the right balance between functionality, visual appeal, and user-friendly interactions within the confined space of a car dashboard.
 
-### Designing for Volkswagen
+## Designing for Volkswagen
 
 In crafting the UI design for Volkswagen, a brand known for embracing gradients, the emphasis is on infusing a sense of dynamic elegance. Gradients are thoughtfully incorporated into the interface, lending depth and dimensionality to visual elements such as buttons and backgrounds. Inspired by Volkswagen's design ethos, the chosen gradients harmonize with the brand's sleek and modern identity, creating an interface that is both visually striking and aligned with Volkswagen's aesthetic preferences.
 
-### Creating a sense of love
+## Creating a sense of love
 
 A user interface that feels like a friend can bring a sense of warmth and happiness into your digital experience. Using friendly colors like soft reds and cheerful yellows makes the interface visually inviting and uplifting. Small playful elements, like animated hearts, add a touch of joy to interactions, making the experience more enjoyable. Customization features, such as personalized themes or avatars, let you put your own stamp on the interface, creating a connection that feels uniquely yours. Smooth and easy navigation ensures that using the interface is a hassle-free, positive experience that leaves you with a smile.
 
-## Development
+# Development
 
 Volkswagen's car interfaces incorporate cutting-edge technology such as high-resolution touchscreens, gesture controls, and voice recognition. The MIB platform and connectivity features showcase Volkswagen's commitment to advanced infotainment systems. In the realm of electric vehicles, Volkswagen's interfaces support EV-specific functionalities, highlighting the brand's dedication to integrating innovative technology into the driving experience.
 
-## Conclusion
+# Feedback
+
+* Senne De Pessemier - Design
+* Minh Tri Ha - Design
+
+## Time reports
+
+### Week 1
+
 
