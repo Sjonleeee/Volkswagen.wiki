@@ -38,7 +38,21 @@ most fun to work on for 7 weeks.
 
 ![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Brain%20writing%202.jpg)
 
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/HLW.jpg)
 
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Brain%20writing%202.jpg)
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Brainwriting%203.jpg)
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Votes.jpg)
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/COCD.jpg)
+
+![](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/Favorites.jpg)
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/6%20thinking%20hats.jpg)
+
+We also did a competition analysis based on our first concept and decided to compare the core features of our concept to pioneers within the market.
 
 ## Design
 
