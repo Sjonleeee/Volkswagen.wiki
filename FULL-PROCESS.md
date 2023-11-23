@@ -24,3 +24,4 @@ questions and started converging using a voting system,
 the COCD box, the 6 thinking hats and of course choosing
 an idea we are both passionate about as we will be working
 on this for 7 weeks.
+
