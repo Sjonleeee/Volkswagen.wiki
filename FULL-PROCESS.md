@@ -17,6 +17,40 @@ Coming up with our concept we used a few different
 brainstorm techniques and then narrowed down our ideas
 using converging techniques.
 
+After that we started to do a lot of desk research about cameras in the car, driving while taking pictures, privacy, the use of the cameras in the cars, how people feel if they take to much pictures, living in the moment instead of living through the lens.
+<img width="769" alt="Screenshot 2023-11-24 at 3 31 48 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/a7e625be-fc0a-4cc3-84d4-351b62427b1e">
+
+
+From these articles we found a lot of people that are driving and being on their phone taking selfies and so own. 
+- https://www.raphaelsonlaw.com/legal-insights/experts-warn-taking-photos-while-driving-is-dangerous
+- https://www.cbsnews.com/news/selfies-while-driving-a-fatal-attraction-for-drivers/
+- https:​​/​/www​.findlaw​.com​/legalblogs​/criminal​-defense​/driving​-while​-taking​-pictures​-is​-a​-traffic​-offense​/
+- https://www.burtoncopeland.com/news/fatal-consequences-taking-selfies-while-driving/
+
+Conclusion from these articles: Where overal more about that people are using their phones to much while driving just for taking a selfie or taking a picture from the view while driving. We found out this is more about safety for the drivers and the people around you or driving with you.
+
+Next to that we also checked about what about the privacy from the cameras.
+- https://theconversation.com/cars-are-a-privacy-nightmare-on-wheels-heres-how-they-get-away-with-collecting-and-sharing-your-data-214386
+- https://www.euractiv.com/section/data-privacy/news/new-study-25-major-car-brands-violate-consumer-privacy-principles/
+- https://www.theverge.com/2023/9/6/23861047/car-user-privacy-report-mozilla-foundation-data-collection
+
+Conclusion: We saw that actually a lot of companies sell the data from the clients to 3th parties. So that actually the security here in Europe is really bad. In other countries like China it's different. 
+
+We also checked about taking pictures how people feel, like if they miss out in the moment itselves and so on:
+- https://adventureisneverfaraway.com/taking-photos-vs-enjoying-the-moment/
+- https://thepassionatephotographer.com/opinion-missing-moment-capturing-time-no-regrets/
+- https://www.quora.com/Does-focusing-on-taking-pictures-while-on-vacation-hinder-your-ability-to-take-it-all-in-and-enjoy-the-moment
+
+Conclusion: We also a lot that people have a lot of issues with living in the moment and that they are to busy with being on phone taking pictures. I saw a lot that people try to be more in the moment and that they try to find a balance but that they really feel it's hard to balance that.
+
+As last we checked other companies what they do with the cameras:
+- https://www.youtube.com/watch?v=self8o7Nhws
+- https://www.youtube.com/watch?v=_LcyRjcoEaE
+- https://www.youtube.com/watch?v=bWMFtGN1hsY
+
+Conclusion: We found out the cameras now are just used to have a security. Only securing the car and filming whats happening around the car for if something would happen.
+ 
+
 We started with brainwriting to get some initial ideas. Once
 we had narrowed down our target audience, we started writing down some pain points
 that would help us in further brainstorms.
