@@ -90,6 +90,62 @@ most fun to work on for 7 weeks.
 
 We also did a competition analysis based on our first concept and decided to compare the core features of our concept to pioneers within the market.
 
+# Week 3 
+Day one we pitched our concept to our teacher and student. From that talk we get a lot of great feedback.
+The conclusion was that we had to split up the concept in 2 different concepts. Because it was to complex and totally 2 different ideas in to 1 concept. 
+
+So with that in mind we try to make 2 different concepts and made each a presentation about it to pitch those 2 concepts to Volkswagen.
+
+## Wednesday:
+After we pitched our 2 concepts to Volkswagen they give us feedback that we should choose 1 and also simplify our concept. Think about the whole journey. 
+
+So after the feedback moment we were a bit overwhelmed again and we took a day break.
+
+On thursday we had a coaching moment, we decided to ask some questions to our coach about if we simply the concept theres not much to design. So Ellen gave us really good coaching, we really need to start choosing a concept and finalizing and start the design process. Well she gave us a good boost again to start working on the concept again.
+
+So we started back again with researching. First we shrinked the concept with less features. 
+As conclusion we have this concept:
+
+LifeCapture Simplified Overview:
+LifeCapture is a system that makes your car rides more fun and memorable. It's like having a smart camera in your car that captures beautiful moments during your trip with a capture companion and even adjusts the car's vibe based on the weather and surrounding.
+ Features:
+DriveCam: This feature uses cameras while you're driving to take pictures and videos, creating a visual diary of your journey.
+ParkCam: Even when your car is parked, LifeCapture keeps snapping pictures. 
+User-Friendly and Always Updated:
+LifeCapture is always connected. It's designed to be easy to use, designed in the interface so you can manage all your pictures and videos without any hassle.
+
+Inspired by You:
+LifeCapture comes from understanding that people love capturing and reliving their adventures. But that most of the time you miss out on capturing or your not living in the moment.  It's made to be super easy, so you can capture and share your travel experiences effortlessly.
+
+Personalized Atmosphere:
+The WeatherSync feature is like magic. It checks the weather and adjusts the atmosphere inside your car. If it's cold outside, it'll make your car feel warm and cozy. It even adjusts the lighting and music to match the weather, creating a chill vibe inside. As well when you driving through the woods it checks the colorpalet of the surrounding and changes the vibe inside the car. 
+Making Every Drive a Story:
+LifeCapture isn't just about driving from one place to another. It's about turning every trip into a unforgetable story. The DriveCam and ParkCam let you capture the beauty in and around you, making each journey a visual adventure.
+
+Capture Companion: Bringing Moments to Life:
+As LifeCapture works its magic, a cute digital character appears on the interface, mimicking the act of filming or taking pictures. This Capture Companion isn't just for show—it's your visual cue, making it clear what LifeCapture is doing. Maybe it's because of this little character that you notice the subtle beauty around you.
+
+Badges for Your Achievements:
+Imagine this: your car is parked, and a flock of 100 birds gracefully passes by. LifeCapture captures the moment, and voila! You receive a 3D "Bird Badge." Your phone buzzes with a notification, celebrating your unique achievement. 
+Enjoy the Ride:
+LifeCapture takes care of capturing awesome moments and setting the right atmosphere. So, you can focus on enjoying the ride without worrying about adjusting settings or missing out on cool photos. It's like having a personal photographer for your road trips!
+<img width="1148" alt="Screenshot 2023-11-25 at 11 48 55 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/a5942c30-1453-4f3a-8a00-c0e5154bd366">
+
+Why did we came up with this idea?
+First target audience:
+<img width="451" alt="Screenshot 2023-11-25 at 11 49 31 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/a05e272c-5dce-4f29-8602-fa586ad69798">
+
+
+Why did we choose this audience is because:
+
+<img width="891" alt="Screenshot 2023-11-25 at 11 49 53 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/259bc586-65d6-498b-a47d-7a6ff14a5630">
+
+Main pain points we found through research is:
+<img width="633" alt="Screenshot 2023-11-25 at 11 50 33 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/2d3e7ff5-b78a-4531-954f-7dfb56c58ff6">
+
+With all these ideas and research and redefining the concept we had to visualize it and see it in a user journey
+
+
 # Design
 Figma of our Design: [https://www.figma.com/file/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?type=design&node-id=193%3A754&mode=design&t=T6t6ycLc0GCNcQp9-1](https://www.figma.com/file/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?type=design&node-id=193%3A754&mode=design&t=T6t6ycLc0GCNcQp9-1)
 
