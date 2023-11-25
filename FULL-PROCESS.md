@@ -144,6 +144,9 @@ Main pain points we found through research is:
 <img width="633" alt="Screenshot 2023-11-25 at 11 50 33 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/2d3e7ff5-b78a-4531-954f-7dfb56c58ff6">
 
 With all these ideas and research and redefining the concept we had to visualize it and see it in a user journey
+<img width="833" alt="Screenshot 2023-11-25 at 2 57 34 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/7927a4df-b82e-4c55-bc88-4bd91e121f01">
+
+
 
 
 # Design
