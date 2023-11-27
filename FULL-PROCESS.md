@@ -90,7 +90,8 @@ most fun to work on for 7 weeks.
 
 We also did a competition analysis based on our first concept and decided to compare the core features of our concept to pioneers within the market.
 
-# Week 3 
+# Redefining concept
+
 Day one we pitched our concept to our teacher and student. From that talk we get a lot of great feedback.
 The conclusion was that we had to split up the concept in 2 different concepts. Because it was to complex and totally 2 different ideas in to 1 concept. 
 
