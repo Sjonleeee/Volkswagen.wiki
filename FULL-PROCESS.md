@@ -167,7 +167,10 @@ Well with this in mind we update the concept:
 With all these ideas and the final concept we started to think about the user journey to have a better and clear view:
 <img width="1158" alt="Screenshot 2023-11-27 at 11 45 05 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/bf59b649-23a1-48d8-bb0f-eb4086d292a0">
 
+## Interface flow
+With all this in mind we started to think how our interface flow will be:
 
+<img width="1151" alt="Screenshot 2023-11-27 at 11 53 53 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/467af35f-69a5-475c-9c2c-9691578bf1d7">
 
 # Design
 Figma of our Design: [https://www.figma.com/file/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?type=design&node-id=193%3A754&mode=design&t=T6t6ycLc0GCNcQp9-1](https://www.figma.com/file/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?type=design&node-id=193%3A754&mode=design&t=T6t6ycLc0GCNcQp9-1)
