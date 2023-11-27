@@ -147,6 +147,26 @@ With all these ideas and research and redefining the concept we had to visualize
 <img width="833" alt="Screenshot 2023-11-25 at 2 57 34 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/7927a4df-b82e-4c55-bc88-4bd91e121f01">
 
 
+Afterwards we had an idea as well so not only the AI take pictures but also the use itselves to have more the feeling that they can also capture beautiful things, by using a hand gesture. When using the hand gesture the car will take pictures of all angles of the car and will show it on the display. You can decide to keep all or to choose which one you like the most. 
+
+By using a hand gesture we checked for the pros and cons.
+
+## Hand Gesture:
+### Pros:
+Hands-Free Operation: A hand gesture allows for a hands-free experience, which can be advantageous for the driver and enhances safety by minimizing distractions.
+Intuitive Interaction: Gestures can be perceived as more intuitive and natural, creating a seamless and engaging user experience.
+Novelty and Fun: Incorporating gestures can add a touch of novelty and fun to the user interaction, aligning with the adventurous and enjoyable nature of LifeCapture.
+### Cons:
+Recognition Accuracy: Gesture recognition technology needs to be precise to avoid false positives or negatives. Ensuring accurate recognition in various driving conditions is crucial.
+Learning Curve: Users may need time to become accustomed to specific gestures, and there could be a learning curve associated with the feature.
+
+Well with this in mind we update the concept:
+<img width="480" alt="Screenshot 2023-11-27 at 11 50 26 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/674b9602-8246-4d63-bd6b-ea75acea1025">
+
+
+With all these ideas and the final concept we started to think about the user journey to have a better and clear view:
+<img width="1158" alt="Screenshot 2023-11-27 at 11 45 05 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/bf59b649-23a1-48d8-bb0f-eb4086d292a0">
+
 
 
 # Design
