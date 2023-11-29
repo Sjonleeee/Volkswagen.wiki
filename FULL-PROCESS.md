@@ -173,6 +173,29 @@ With all this in mind we started to think how our interface flow will be:
 
 <img width="1151" alt="Screenshot 2023-11-27 at 11 53 53 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/467af35f-69a5-475c-9c2c-9691578bf1d7">
 
+# Research design
+## 3D Styles
+<img width="290" alt="Screenshot 2023-11-29 at 5 40 08 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/3ed35c6a-0b04-417a-a618-ff7e08ec81b4">
+
+## 3D badges 
+<img width="519" alt="Screenshot 2023-11-29 at 5 40 58 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/352a8bed-0f74-4e92-90c9-36c1d9d738ce">
+
+## First character
+<img width="539" alt="Screenshot 2023-11-29 at 5 41 48 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/03834e5d-fd1f-4f5b-9d87-b0b0fe48c354">
+ research
+
+## Conclusion
+We found out we will be working with Abstract 3D because it gives us that clean and cool vibe we admire in Volkswagen's design.   This style lets us get creative with shapes and colors, especially using gradients for a modern and dynamic look. 
+Since our main audience is young people, we're using playful colors and a bit of green to make it feel like an adventure.   We want our design to capture that exciting trip vibe, you know?
+Abstract 3D isn't just about looks for us—it's a way to show we're fresh, modern, and ready for some exciting experiences. 
+
+List of our design:
+- 3D icons
+- 3D capture companion (abstract)
+- 3D badges
+- Atmosphere lights depending on color pallet of surrounding.
+ 
+
 # Design
 Figma of our Design: [https://www.figma.com/file/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?type=design&node-id=193%3A754&mode=design&t=T6t6ycLc0GCNcQp9-1](https://www.figma.com/file/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?type=design&node-id=193%3A754&mode=design&t=T6t6ycLc0GCNcQp9-1)
 
@@ -199,6 +222,19 @@ In crafting the UI design for Volkswagen, a brand known for embracing gradients,
 ## Creating a sense of love
 
 A user interface that feels like a friend can bring a sense of warmth and happiness into your digital experience. Using friendly colors like soft reds and cheerful yellows makes the interface visually inviting and uplifting. Small playful elements, like animated hearts, add a touch of joy to interactions, making the experience more enjoyable. Customization features, such as personalized themes or avatars, let you put your own stamp on the interface, creating a connection that feels uniquely yours. Smooth and easy navigation ensures that using the interface is a hassle-free, positive experience that leaves you with a smile.
+
+## First taught for App design
+We decided to make an App first with our first concept so we started making wireframes:
+<img width="516" alt="Screenshot 2023-11-29 at 5 49 56 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/39c32e1c-e4bc-4653-8027-c08c3c2a5129">
+<img width="563" alt="Screenshot 2023-11-29 at 5 50 06 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/ebb04c82-7b66-421b-882c-5bc976b1cd5c">
+
+## Interface design first concept
+ 
+<img width="560" alt="Screenshot 2023-11-29 at 5 50 30 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/8f72b7d9-8864-4884-84dc-65d24a122288">
+ 
+<img width="645" alt="Screenshot 2023-11-29 at 5 50 43 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/c73b9a3a-4490-4a74-884c-8f053b5f862a">
+
+
 
 # Development
 
