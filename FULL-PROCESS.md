@@ -235,6 +235,32 @@ We decided to make an App first with our first concept so we started making wire
 <img width="645" alt="Screenshot 2023-11-29 at 5 50 43 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/c73b9a3a-4490-4a74-884c-8f053b5f862a">
 
 
+## Design experiments concept 1:
+With these experiments we went for gradient look so we stay in the branding of Volkswagen. As well to let the the design look really clean and abstract.
+
+<img width="203" alt="Screenshot 2023-11-29 at 5 54 24 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/25a21a84-44ed-4d48-ab5c-4ee2a36f4cad">
+
+<img width="418" alt="Screenshot 2023-11-29 at 5 54 54 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/cc3c94fe-d554-48f3-bdc6-0bfbdbec891b">
+
+<img width="376" alt="Screenshot 2023-11-29 at 5 54 38 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/5ba2ad59-4531-455d-b4da-7f52a1f6a9df">
+
+## Feedback VW
+After the feedback from our client we realized that the colors didn't communicate adventure. We used to much dark colors and it didn't fit with the concept.
+
+## Experimenting designs
+So we decided to check to look more for playful colors or colors that will be in our concept that if you ride through the woods the color pallet changes. So we decided to make as well a greeniesh look.
+<img width="250" alt="Screenshot 2023-11-29 
+<img width="340" alt="Screenshot 2023-11-29 at 5 58 36 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/4bd35334-895d-46f0-9907-322297ae5c60">
+at 5 58 26 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/6938ef66-7a1c-4835-aee6-34289a0b517c">
+
+## Icons
+We decided to use 3D icons, since our whole interface and designs will be mostly 3D. We want to use animation for our capture companion and as well in our icons.
+
+
+ 
+<img width="284" alt="Screenshot 2023-11-29 at 5 59 30 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/13691632-74a9-45b8-9361-33d730b0f9b1">
+<img width="429" alt="Screenshot 2023-11-29 at 5 59 41 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/f4c7e2ad-604e-494b-a356-937ba8dbdbe8">
+
 
 # Development
 
