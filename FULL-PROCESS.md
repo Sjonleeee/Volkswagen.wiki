@@ -252,11 +252,52 @@ So we decided to check to look more for playful colors or colors that will be in
 
 <img width="340" alt="Screenshot 2023-11-29 at 5 58 36 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/4bd35334-895d-46f0-9907-322297ae5c60">
 
+## Iterations of the design
+
+### First iterations of the design
+We put decided to go with a new kind of style for the interface that is lighter and is more colourful.
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/week4/Screenshot%202023-12-01%20at%2017.20.25.png)
+
+### Second iterations of the design
+After sitting down with our coach we decided to add delve deeper into one style and we decided to create a new brandsheet that would solidify our style.
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/week4/Brandsheet-1.png)
+
+After meeting with the people at Volkswagen they gave us the feedback to create our iterations using the storyboard and not work out every single atmosphere and situation. And so we made our brandsheet in a color that would come into our user journey.
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/week4/Brandsheet.png)
+
+### Third iterations of the design
+This one is hitting the nail on the head for us as well as for Volkswagen. We used the blue of Volkswagen but also created one atmosphere page.
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/week4/Screenshot%202023-12-01%20at%2017.21.08.png)
+
+### Badges
+Our badges also got a new look. As our target audience is 20 to 30 years old the chance is quiet big that they will recognise these as pokémon cards but they are also fun for kids.
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/week4/badges.png)
+
+### Capture companion
+Our capture companion had a few iterations after deciding a style.
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/week4/iterations%20cc.png)
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/week4/different%20versions.png)
+
+##Onboarding
+Going along with a new feature in a car, it's also necessary to have an onboarding/introduction to the new feature. We had made some wireframes and designed it according to our chosen style.
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/week4/Screenshot%202023-12-01%20at%2017.18.48.png)
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/week4/Screenshot%202023-12-01%20at%2017.18.57.png)
+
+Showing this to our coach made it clear that we should reduce the amount of text and make more use of animations, as these are easier to follow and can make it just as clear what the concept is.
+
+![image](https://github.com/Sjonleeee/Volkswagen/blob/main/assets/week4/Group%201.png)
+
+This storyboard shows what animations we want to use and how we want to explain the experience through animation. However after sitting down with another teacher we might want to reduce the amount of animation a little bit. 
+
 ## Icons
 We decided to use 3D icons, since our whole interface and designs will be mostly 3D. We want to use animation for our capture companion and as well in our icons.
 
-
- 
 <img width="284" alt="Screenshot 2023-11-29 at 5 59 30 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/13691632-74a9-45b8-9361-33d730b0f9b1">
 <img width="429" alt="Screenshot 2023-11-29 at 5 59 41 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/f4c7e2ad-604e-494b-a356-937ba8dbdbe8">
 
