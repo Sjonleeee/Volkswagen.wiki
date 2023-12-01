@@ -223,7 +223,7 @@ In crafting the UI design for Volkswagen, a brand known for embracing gradients,
 
 A user interface that feels like a friend can bring a sense of warmth and happiness into your digital experience. Using friendly colors like soft reds and cheerful yellows makes the interface visually inviting and uplifting. Small playful elements, like animated hearts, add a touch of joy to interactions, making the experience more enjoyable. Customization features, such as personalized themes or avatars, let you put your own stamp on the interface, creating a connection that feels uniquely yours. Smooth and easy navigation ensures that using the interface is a hassle-free, positive experience that leaves you with a smile.
 
-## First taught for App design
+## First thought for App design
 We decided to make an App first with our first concept so we started making wireframes:
 <img width="516" alt="Screenshot 2023-11-29 at 5 49 56 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/39c32e1c-e4bc-4653-8027-c08c3c2a5129">
 <img width="563" alt="Screenshot 2023-11-29 at 5 50 06 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/ebb04c82-7b66-421b-882c-5bc976b1cd5c">
@@ -249,9 +249,8 @@ After the feedback from our client we realized that the colors didn't communicat
 
 ## Experimenting designs
 So we decided to check to look more for playful colors or colors that will be in our concept that if you ride through the woods the color pallet changes. So we decided to make as well a greeniesh look.
-<img width="250" alt="Screenshot 2023-11-29 
+
 <img width="340" alt="Screenshot 2023-11-29 at 5 58 36 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/4bd35334-895d-46f0-9907-322297ae5c60">
-at 5 58 26 PM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/6938ef66-7a1c-4835-aee6-34289a0b517c">
 
 ## Icons
 We decided to use 3D icons, since our whole interface and designs will be mostly 3D. We want to use animation for our capture companion and as well in our icons.
