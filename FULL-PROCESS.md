@@ -325,15 +325,20 @@ So then we decided that the dark mode was better to be working on.
 
 ## 3D design
 Experimenting with 3D badges 
-<img width="485" alt="Screenshot 2023-12-07 at 11 23 40 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/c16f75ab-6534-4538-804e-eb39e4ec71ab">
-<img width="976" alt="Screenshot 2023-12-07 at 11 33 10 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/45d691de-bec1-4c03-bb05-f47cd433b0bf">
+<img width="483" alt="Screenshot 2023-12-07 at 11 36 01 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/5fca07b4-ff89-4799-85d1-bcdbbc2120d8">
+
+
+## Start our journey 3D 
+<img width="588" alt="Screenshot 2023-12-07 at 11 36 35 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/bbb80d55-84ef-468e-8590-1f0b0b2d38b0">
+
+
 
 
 
 ## Animation
 After that we are looking really like how can we do the small micro animation and start the Animation in blender.
 
-Starting off by the animation for the badges. How the badges will be animated when you recieve on. Or when you click on the detail page and you see the whole card and all information from it.
+Starting off by the animation for the badges. How the badges will be animated when you receive on. Or when you click on the detail page and you see the whole card and all information from it.
 
 After that we looked as well how we should do the small onboarding for to introduce LifeCapture. 
 
