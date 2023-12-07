@@ -340,9 +340,14 @@ Experimenting with 3D badges
 ![House 2](https://github.com/Sjonleeee/Volkswagen/assets/93122932/62b5d67a-1434-42dd-8721-f64515431d34)
 ![Nature house](https://github.com/Sjonleeee/Volkswagen/assets/93122932/60936958-c134-4aa8-8790-aec0374973fd)
 
+## Animation
+After that we are looking really like how can we do the small micro animation and start the Animation in blender.
 
-Feedback:
+Starting off by the animation for the badges. How the badges will be animated when you recieve on. Or when you click on the detail page and you see the whole card and all information from it.
 
+After that we looked as well how we should do the small onboarding for to introduce LifeCapture. 
+
+As last we did the small animations from the micro animation such as if you drive through the nature the house of "Finish our journey will have trees around the house and so on"
 
 # Development
 
