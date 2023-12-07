@@ -325,20 +325,10 @@ So then we decided that the dark mode was better to be working on.
 
 ## 3D design
 Experimenting with 3D badges 
-![Beer badge](https://github.com/Sjonleeee/Volkswagen/assets/93122932/d2ee7ccb-4070-40c8-bd35-9f3cd0623f8d)
-![Default challenge](https://github.com/Sjonleeee/Volkswagen/assets/93122932/1a6ad6c3-2a12-416c-8b42-2646b141bcae)
-![Default](https://github.com/Sjonleeee/Volkswagen/assets/93122932/a80c2cad-8efa-4490-93d7-5fd1ee86fd21)
-![Fox badge FINAL one](https://github.com/Sjonleeee/Volkswagen/assets/93122932/2c72f560-b156-4392-91cb-f7f33fe9da54)
-![Fox badge FINAL](https://github.com/Sjonleeee/Volkswagen/assets/93122932/fe49c2ea-0118-4224-9e6f-fee91cd328bc)
-![Fox badge](https://github.com/Sjonleeee/Volkswagen/assets/93122932/8325de28-72de-4be7-9fd9-7c4bcf4a8918)
-![Gold pigeon](https://github.com/Sjonleeee/Volkswagen/assets/93122932/d4c2253e-4060-4c52-ac2c-f4b3b00491ed)
-![Nature fox](https://github.com/Sjonleeee/Volkswagen/assets/93122932/7f9d20db-9b56-4e68-a499-242698b160d1)
-![Orange](https://github.com/Sjonleeee/Volkswagen/assets/93122932/9bbe2855-df2e-422d-9e1c-c67d7f59b6f4)
-![Pigeon badge](https://github.com/Sjonleeee/Volkswagen/assets/93122932/d665467d-8701-4816-9e2a-d49256f09f78)
-![Pigeon glass see through](https://github.com/Sjonleeee/Volkswagen/assets/93122932/770b01d4-8e54-4475-b85d-1b0fafa14603)
-![Pigeon glass](https://github.com/Sjonleeee/Volkswagen/assets/93122932/7a4953ef-d3b9-4cc8-95fa-b1690d8e0f82)
-![House 2](https://github.com/Sjonleeee/Volkswagen/assets/93122932/62b5d67a-1434-42dd-8721-f64515431d34)
-![Nature house](https://github.com/Sjonleeee/Volkswagen/assets/93122932/60936958-c134-4aa8-8790-aec0374973fd)
+<img width="485" alt="Screenshot 2023-12-07 at 11 23 40 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/c16f75ab-6534-4538-804e-eb39e4ec71ab">
+<img width="976" alt="Screenshot 2023-12-07 at 11 33 10 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/45d691de-bec1-4c03-bb05-f47cd433b0bf">
+
+
 
 ## Animation
 After that we are looking really like how can we do the small micro animation and start the Animation in blender.
