@@ -331,9 +331,13 @@ Experimenting with 3D badges
 ## Start our journey 3D 
 <img width="588" alt="Screenshot 2023-12-07 at 11 36 35 AM" src="https://github.com/Sjonleeee/Volkswagen/assets/93122932/bbb80d55-84ef-468e-8590-1f0b0b2d38b0">
 
+# DESIGN ITERATIONS FILES
 
+Design iterations 1
+https://www.figma.com/proto/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?page-id=764%3A450&type=design&node-id=768-712&viewport=225%2C1434%2C0.18&t=bmDW0rRxnmaIca1d-1&scaling=min-zoom&starting-point-node-id=768%3A712&show-proto-sidebar=1&mode=design
 
-
+Design iterations 2
+https://www.figma.com/proto/MuuwQVH7ybZEdNLkXFGrww/BACHELOR-THESIS?page-id=764%3A450&type=design&node-id=988-7410&viewport=16%2C1443%2C0.18&t=WLm3XCODEn1TE4Vz-1&scaling=min-zoom&starting-point-node-id=988%3A7410&show-proto-sidebar=1&mode=design
 
 ## Animation
 After that we are looking really like how can we do the small micro animation and start the Animation in blender.
