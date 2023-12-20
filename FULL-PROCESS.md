@@ -348,13 +348,20 @@ As last we did the small animations from the micro animation such as if you driv
 
 Volkswagen's car interfaces incorporate cutting-edge technology such as high-resolution touchscreens, gesture controls, and voice recognition. The MIB platform and connectivity features showcase Volkswagen's commitment to advanced infotainment systems. In the realm of electric vehicles, Volkswagen's interfaces support EV-specific functionalities, highlighting the brand's dedication to integrating innovative technology into the driving experience.
 
+## Camera AI technology
+For the Cameras that uses AI for recognizes landscapes, emotions, cool angled photos we would use 
+https://opencv.org/
+
+Its an openCv source library that uses C++ that mainly focuses on Camera recognitions.
+
+## Ambient light
+For the ambient lights for the atmopsheres will be the programs that Volkswagen used. They already using code based programs for they ambient lights. (not sure if I can i note this down here what language it is).
+
 # Feedback
 
 * Senne De Pessemier - Design
 * Minh Tri Ha - Design
 
-## Time reports
 
-### Week 1
 
 
